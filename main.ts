@@ -9,7 +9,7 @@ const card = [
   '2. Crack in the eggs, leave 30 seconds, then scramble loosely so big soft curds remain.',
   '3. Pour in soy, sugar and water. Toss 20 seconds until the sauce shines and coats the eggs.',
   '4. Spoon over hot rice, top with spring onion, eat straight away.',
-  'Pro tip: a cold splash of water in the pan at the end stops the eggs cooking and keeps them silky.',
+  'Pro tip: a cold splash of water in the pan at the end stops the eggs cooking and keeps them silky. No spring onion? A pinch of sesame seeds or crushed peanuts gives the same crunch.',
 ].join('\n');
 mkdirSync(out, { recursive: true });
 writeFileSync(join(out, 'entry.txt'), card + '\n');
